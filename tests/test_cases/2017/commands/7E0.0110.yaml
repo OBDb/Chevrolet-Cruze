@@ -14,3 +14,8 @@ test_cases:
   response: |-
     7E810094110005100BE
     7E8217FB813AAAAAAAA
+- expected_values:
+    MAF: 4.29
+  response: |-
+    7E81009411001AD00BE
+    7E8217FB813AAAAAAAA
