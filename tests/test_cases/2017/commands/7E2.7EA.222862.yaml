@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    CRUZE_TRANS_P: 4400
+  response: 7EA056228621130
+- expected_values:
+    CRUZE_TRANS_P: 12088
+  response: 7EA056228622F38

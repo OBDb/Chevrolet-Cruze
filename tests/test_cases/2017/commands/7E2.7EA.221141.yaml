@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.221141
+test_cases:
+- expected_values:
+    CRUZE_IGN_V_V2: 14.3
+  response: 7EA046211418F
+- expected_values:
+    CRUZE_IGN_V_V2: 14.4
+  response: 7EA0462114190
