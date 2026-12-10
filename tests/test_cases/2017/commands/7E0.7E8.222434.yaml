@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    CRUZE_ECM_AXLE_TQ_DRIVER_REQ: -33
+  response: 7E80562243457E5
+- expected_values:
+    CRUZE_ECM_AXLE_TQ_DRIVER_REQ: 29
+  response: '7E8056224345823'
+- expected_values:
+    CRUZE_ECM_AXLE_TQ_DRIVER_REQ: 66
+  response: '7E8056224345848'
+- expected_values:
+    CRUZE_ECM_AXLE_TQ_DRIVER_REQ: 95
+  response: '7E8056224345865'
+- expected_values:
+    CRUZE_ECM_AXLE_TQ_DRIVER_REQ: 114
+  response: '7E8056224345878'
+- expected_values:
+    CRUZE_ECM_AXLE_TQ_DRIVER_REQ: 345
+  response: 7E805622434595F
