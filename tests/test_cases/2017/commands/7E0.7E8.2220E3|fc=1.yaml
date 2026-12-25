@@ -7,5 +7,5 @@ test_cases:
     CRUZE_BP_ACT: 5.03
   response: 7E8056220E301F7
 - expected_values:
-    CRUZE_BP_ACT: 63.58
-  response: 7E8056220E318D6
+    CRUZE_BP_ACT: 64.04
+  response: 7E8056220E31904
